@@ -1,7 +1,7 @@
 # Cinnamon Monitor Extension
 
 NAME      := cinnamon-monitor-extension
-VERSION   := 0.1.0
+VERSION   := 0.1.1
 DESTDIR   ?=
 PREFIX    ?= /usr
 LIBDIR    := $(PREFIX)/lib/$(NAME)

@@ -15,5 +15,8 @@ for script in preinst postinst postrm; do
     install -m 755 "$ROOT/packaging/debian/$script" "$STAGE/DEBIAN/$script"
 done
 find "$STAGE" -name __pycache__ -prune -exec rm -rf {} +
+echo "Installed-Size: $(du -k -s --apparent-size --exclude=DEBIAN "$STAGE" | cut -f1)" >> "$STAGE/DEBIAN/control.size"
+sed -i -e "/^Priority:/r $STAGE/DEBIAN/control.size" "$STAGE/DEBIAN/control"
+rm "$STAGE/DEBIAN/control.size"
 
 dpkg-deb --root-owner-group --build "$STAGE" "$ROOT/build/cinnamon-monitor-extension_${VERSION}_all.deb"

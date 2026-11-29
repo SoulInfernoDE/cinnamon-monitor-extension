@@ -10,7 +10,7 @@ an, mit denen sich der Monitor über **DDC/CI** steuern lässt, soweit der Monit
 | Gruppe | Werte |
 | --- | --- |
 | Bild | Bildmodus, Kontrast, Schärfe, Gamma, Bildskalierung |
-| Farbe | Farbvoreinstellung, Farbtemperatur, RGB-Verstärkung, RGB-Schwarzwert, Sättigung, Farbton, Sättigung und Farbton in sechs Achsen |
+| Farbe | Farbvoreinstellung, Farbtemperatur (sofern die Voreinstellungen keine Temperaturen sind), RGB-Verstärkung, RGB-Schwarzwert, Sättigung, Farbton, Sättigung und Farbton in sechs Achsen |
 | Ton des Monitors | Lautstärke, Stummschalten, Mikrofonlautstärke, Höhen, Bässe |
 | Eingang und Monitormenü | Eingangsquelle, Sprache des Monitormenüs, Menüsperre |
 
@@ -42,8 +42,8 @@ an, mit denen sich der Monitor über **DDC/CI** steuern lässt, soweit der Monit
 Das `.deb` aus der [neuesten Version](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) laden und installieren:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.0/cinnamon-monitor-extension_0.1.0_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.0_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.1/cinnamon-monitor-extension_0.1.1_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.1_all.deb
 ```
 
 Oder selbst mit `make deb` bauen (das Paket liegt danach in `build/`). Offene Systemeinstellungen vor dem nächsten

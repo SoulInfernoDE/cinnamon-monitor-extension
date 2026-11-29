@@ -113,7 +113,9 @@ class Monitor:
             return None
         try:
             if isinstance(feature, features.Temperature):
-                if 0x0B not in vcp:
+                # Where the presets are temperatures, 0x0C only jumps between them: it silently
+                # leaves the user preset and accepts no value in between
+                if 0x0B not in vcp or features.KELVIN_PRESETS.intersection(vcp.get(0x14, ())):
                     return None
                 feature.increment = self.bus.read_vcp(0x0B).current
             reply = self.bus.read_vcp(feature.code)

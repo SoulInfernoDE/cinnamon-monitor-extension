@@ -21,6 +21,9 @@ COLOR_PRESETS = {
     0x0D: N_("User 3"),
 }
 
+# Presets that are a color temperature
+KELVIN_PRESETS = frozenset(range(0x03, 0x0B))
+
 PICTURE_MODES = {
     0x00: N_("Standard"), 0x01: N_("Productivity"), 0x02: N_("Mixed"), 0x03: N_("Movie"),
     0x04: N_("User defined"), 0x05: N_("Games"), 0x06: N_("Sports"), 0x07: N_("Professional"),

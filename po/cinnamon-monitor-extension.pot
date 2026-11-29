@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: cinnamon-monitor-extension 0.1.0\n"
+"Project-Id-Version: cinnamon-monitor-extension 0.1.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 14:36+0100\n"
+"POT-Creation-Date: 2026-11-29 15:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME\n"
 "Language-Team: LANGUAGE\n"
@@ -85,412 +85,412 @@ msgstr ""
 msgid "User 3"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:25
+#: src/cinnamon_monitor/features.py:28
 msgid "Standard"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:25
+#: src/cinnamon_monitor/features.py:28
 msgid "Productivity"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:25
+#: src/cinnamon_monitor/features.py:28
 msgid "Mixed"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:25
+#: src/cinnamon_monitor/features.py:28
 msgid "Movie"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:26
+#: src/cinnamon_monitor/features.py:29
 msgid "User defined"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:26
+#: src/cinnamon_monitor/features.py:29
 msgid "Games"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:26
+#: src/cinnamon_monitor/features.py:29
 msgid "Sports"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:26
+#: src/cinnamon_monitor/features.py:29
 msgid "Professional"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:27
+#: src/cinnamon_monitor/features.py:30
 msgid "Standard (low power)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:27
+#: src/cinnamon_monitor/features.py:30
 msgid "Standard (medium power)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:27
+#: src/cinnamon_monitor/features.py:30
 msgid "Demonstration"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:28
+#: src/cinnamon_monitor/features.py:31
 msgid "Dynamic contrast"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:32
+#: src/cinnamon_monitor/features.py:35
 msgid "No scaling"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:32
+#: src/cinnamon_monitor/features.py:35
 msgid "Fill, keep aspect ratio"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:32
+#: src/cinnamon_monitor/features.py:35
 msgid "Fill height"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:33
+#: src/cinnamon_monitor/features.py:36
 msgid "Fill width"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:33
+#: src/cinnamon_monitor/features.py:36
 msgid "Fill height, keep aspect ratio"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:34
+#: src/cinnamon_monitor/features.py:37
 msgid "Fill width, keep aspect ratio"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:34
+#: src/cinnamon_monitor/features.py:37
 msgid "Linear"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:35
+#: src/cinnamon_monitor/features.py:38
 msgid "Anamorphic, squeezed"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:35
+#: src/cinnamon_monitor/features.py:38
 msgid "Anamorphic, stretched"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:40
+#: src/cinnamon_monitor/features.py:43
 msgid "Composite 1"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:40
+#: src/cinnamon_monitor/features.py:43
 msgid "Composite 2"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:41
+#: src/cinnamon_monitor/features.py:44
 msgid "Tuner 1"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:41
+#: src/cinnamon_monitor/features.py:44
 msgid "Tuner 2"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:41
+#: src/cinnamon_monitor/features.py:44
 msgid "Tuner 3"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:42
+#: src/cinnamon_monitor/features.py:45
 msgid "Component 1"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:42
+#: src/cinnamon_monitor/features.py:45
 msgid "Component 2"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:42
+#: src/cinnamon_monitor/features.py:45
 msgid "Component 3"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:48
+#: src/cinnamon_monitor/features.py:51
 msgid "Chinese (traditional)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:48
+#: src/cinnamon_monitor/features.py:51
 msgid "English"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:48
+#: src/cinnamon_monitor/features.py:51
 msgid "French"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:48
+#: src/cinnamon_monitor/features.py:51
 msgid "German"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:49
+#: src/cinnamon_monitor/features.py:52
 msgid "Italian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:49
+#: src/cinnamon_monitor/features.py:52
 msgid "Japanese"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:49
+#: src/cinnamon_monitor/features.py:52
 msgid "Korean"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:49
+#: src/cinnamon_monitor/features.py:52
 msgid "Portuguese (Portugal)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:50
+#: src/cinnamon_monitor/features.py:53
 msgid "Russian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:50
+#: src/cinnamon_monitor/features.py:53
 msgid "Spanish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:50
+#: src/cinnamon_monitor/features.py:53
 msgid "Swedish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:50
+#: src/cinnamon_monitor/features.py:53
 msgid "Turkish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:51
+#: src/cinnamon_monitor/features.py:54
 msgid "Chinese (simplified)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:51
+#: src/cinnamon_monitor/features.py:54
 msgid "Portuguese (Brazil)"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:51
+#: src/cinnamon_monitor/features.py:54
 msgid "Arabic"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:52
+#: src/cinnamon_monitor/features.py:55
 msgid "Bulgarian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:52
+#: src/cinnamon_monitor/features.py:55
 msgid "Croatian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:52
+#: src/cinnamon_monitor/features.py:55
 msgid "Czech"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:52
+#: src/cinnamon_monitor/features.py:55
 msgid "Danish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:53
+#: src/cinnamon_monitor/features.py:56
 msgid "Dutch"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:53
+#: src/cinnamon_monitor/features.py:56
 msgid "Estonian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:53
+#: src/cinnamon_monitor/features.py:56
 msgid "Finnish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:53
+#: src/cinnamon_monitor/features.py:56
 msgid "Greek"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:54
+#: src/cinnamon_monitor/features.py:57
 msgid "Hebrew"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:54
+#: src/cinnamon_monitor/features.py:57
 msgid "Hindi"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:54
+#: src/cinnamon_monitor/features.py:57
 msgid "Hungarian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:54
+#: src/cinnamon_monitor/features.py:57
 msgid "Latvian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:55
+#: src/cinnamon_monitor/features.py:58
 msgid "Lithuanian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:55
+#: src/cinnamon_monitor/features.py:58
 msgid "Norwegian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:55
+#: src/cinnamon_monitor/features.py:58
 msgid "Polish"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:55
+#: src/cinnamon_monitor/features.py:58
 msgid "Romanian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:56
+#: src/cinnamon_monitor/features.py:59
 msgid "Serbian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:56
+#: src/cinnamon_monitor/features.py:59
 msgid "Slovak"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:56
+#: src/cinnamon_monitor/features.py:59
 msgid "Slovenian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:56
+#: src/cinnamon_monitor/features.py:59
 msgid "Thai"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:57
+#: src/cinnamon_monitor/features.py:60
 msgid "Ukrainian"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:57
+#: src/cinnamon_monitor/features.py:60
 msgid "Vietnamese"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:125
+#: src/cinnamon_monitor/features.py:128
 #, python-format
 msgid "Value %s"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:175
+#: src/cinnamon_monitor/features.py:178
 msgid "Picture mode"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:176
+#: src/cinnamon_monitor/features.py:179
 msgid "Contrast"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:177
+#: src/cinnamon_monitor/features.py:180
 msgid "Sharpness"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:178
+#: src/cinnamon_monitor/features.py:181
 msgid "Gamma"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:179
+#: src/cinnamon_monitor/features.py:182
 msgid "Image scaling"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:181
+#: src/cinnamon_monitor/features.py:184
 msgid "Color preset"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:182
+#: src/cinnamon_monitor/features.py:185
 msgid "Color temperature"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:183
+#: src/cinnamon_monitor/features.py:186
 msgid "Red gain"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:184
+#: src/cinnamon_monitor/features.py:187
 msgid "Green gain"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:185
+#: src/cinnamon_monitor/features.py:188
 msgid "Blue gain"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:186
+#: src/cinnamon_monitor/features.py:189
 msgid "Red black level"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:187
+#: src/cinnamon_monitor/features.py:190
 msgid "Green black level"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:188
+#: src/cinnamon_monitor/features.py:191
 msgid "Blue black level"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:189
+#: src/cinnamon_monitor/features.py:192
 msgid "Saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:190
+#: src/cinnamon_monitor/features.py:193
 msgid "Hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:191
+#: src/cinnamon_monitor/features.py:194
 msgid "Red saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:192
+#: src/cinnamon_monitor/features.py:195
 msgid "Yellow saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:193
+#: src/cinnamon_monitor/features.py:196
 msgid "Green saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:194
+#: src/cinnamon_monitor/features.py:197
 msgid "Cyan saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:195
+#: src/cinnamon_monitor/features.py:198
 msgid "Blue saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:196
+#: src/cinnamon_monitor/features.py:199
 msgid "Magenta saturation"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:197
+#: src/cinnamon_monitor/features.py:200
 msgid "Red hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:198
+#: src/cinnamon_monitor/features.py:201
 msgid "Yellow hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:199
+#: src/cinnamon_monitor/features.py:202
 msgid "Green hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:200
+#: src/cinnamon_monitor/features.py:203
 msgid "Cyan hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:201
+#: src/cinnamon_monitor/features.py:204
 msgid "Blue hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:202
+#: src/cinnamon_monitor/features.py:205
 msgid "Magenta hue"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:204
+#: src/cinnamon_monitor/features.py:207
 msgid "Volume"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:205
+#: src/cinnamon_monitor/features.py:208
 msgid "Mute"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:206
+#: src/cinnamon_monitor/features.py:209
 msgid "Microphone volume"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:207
+#: src/cinnamon_monitor/features.py:210
 msgid "Treble"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:208
+#: src/cinnamon_monitor/features.py:211
 msgid "Bass"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:210
+#: src/cinnamon_monitor/features.py:213
 msgid "Input source"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:211
+#: src/cinnamon_monitor/features.py:214
 msgid "Language of the monitor menu"
 msgstr ""
 
-#: src/cinnamon_monitor/features.py:212
+#: src/cinnamon_monitor/features.py:215
 msgid "Lock the monitor menu"
 msgstr ""
 

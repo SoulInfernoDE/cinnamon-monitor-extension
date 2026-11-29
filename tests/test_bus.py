@@ -95,13 +95,36 @@ class Transfers(Base):
         with self.assertRaises(bus_mod.DDCError):
             monitor.bus.read_vcp(0x12)
         monitor.refresh()  # keeps the last values
-        self.assertEqual(len(monitor.controls), len(features.build()))
+        self.assertEqual(len(monitor.controls), len(features.build()) - 1)
 
 
 class Offered(Base):
     def test_full_monitor_offers_everything(self):
         _monitor, controls = self.load(vm.full_monitor())
-        self.assertEqual(set(controls), {f.code for f in features.build()})
+        # no 0x0C: the presets of this monitor are temperatures already
+        self.assertEqual(set(controls), {f.code for f in features.build()} - {0x0C})
+
+    def test_temperature_without_temperature_presets(self):
+        for presets in ("14(01 02 0B)", ""):
+            virtual = vm.full_monitor()
+            virtual.caps = virtual.caps.replace(b"14(01 05 08 0B)", presets.encode())
+            virtual.values[0x14] = [0x0B, 0x0B]
+            with vm.installed([virtual], skip_sleep=True):
+                monitor, = monitor_mod.discover()
+                monitor.load()
+            control, = [c for c in monitor.controls if c.feature.code == 0x0C]
+            self.assertEqual(control.feature.text(control.value), "6500 K")
+            self.assertEqual(control.value, 35)
+
+    def test_temperature_needs_a_plausible_increment(self):
+        for increment in (0, 501):
+            virtual = vm.full_monitor()
+            virtual.caps = virtual.caps.replace(b"14(01 05 08 0B)", b"14(01 0B)")
+            virtual.values[0x0B] = [increment, 0]
+            with vm.installed([virtual], skip_sleep=True):
+                monitor, = monitor_mod.discover()
+                monitor.load()
+            self.assertNotIn(0x0C, [c.feature.code for c in monitor.controls])
 
     def test_no_brightness_power_reset_or_vendor_code(self):
         for feature in features.build():
@@ -117,7 +140,7 @@ class Offered(Base):
              0x6C: [80, 100], 0x6E: [80, 100], 0x70: [80, 100], 0x87: [4, 4], 0xCA: [1, 2],
              0xCC: [3, 13], 0xD6: [1, 5]})
         _monitor, controls = self.load(virtual)
-        self.assertEqual(sorted(controls), [0x0C, 0x12, 0x14, 0x16, 0x18, 0x1A, 0x60, 0x87])
+        self.assertEqual(sorted(controls), [0x12, 0x14, 0x16, 0x18, 0x1A, 0x60, 0x87])
 
     def test_announced_but_unsupported_or_implausible_is_hidden(self):
         virtual = vm.full_monitor(vcp_types={0x87: 1})

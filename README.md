@@ -10,7 +10,7 @@ can be controlled with over **DDC/CI**, as far as the monitor announces them:
 | Group | Values |
 | --- | --- |
 | Picture | picture mode, contrast, sharpness, gamma, image scaling |
-| Color | color preset, color temperature, RGB gain, RGB black level, saturation, hue, six-axis saturation and hue |
+| Color | color preset, color temperature (unless the presets are temperatures), RGB gain, RGB black level, saturation, hue, six-axis saturation and hue |
 | Monitor sound | volume, mute, microphone volume, treble, bass |
 | Input and monitor menu | input source, language of the monitor menu, menu lock |
 
@@ -41,8 +41,8 @@ can be controlled with over **DDC/CI**, as far as the monitor announces them:
 Download the `.deb` from the [latest release](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) and install it:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.0/cinnamon-monitor-extension_0.1.0_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.0_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.1/cinnamon-monitor-extension_0.1.1_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.1_all.deb
 ```
 
 Or build it yourself with `make deb` (the package ends up in `build/`). Close System Settings before opening it
