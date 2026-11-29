@@ -24,6 +24,8 @@ PAGE_NAME = "monitor"
 APPLY_DELAY_MS = 120
 # Some values (presets) take a moment until the dependent ones are updated
 SETTLE_MS = 400
+# A monitor that finds no signal on the new input returns by itself after some seconds
+INPUT_RECHECK_MS = (2000, 4000, 7000, 11000)
 
 
 def ignore_scrolling(widget):
@@ -159,6 +161,7 @@ class MonitorPage(SettingsPage):
         self.busy = False
         self.loaded = False
         self.settle_source = None
+        self.recheck_sources = []
 
         section = self.add_section(_("Monitor"))
         self.combo = Gtk.ComboBoxText()
@@ -318,6 +321,8 @@ class MonitorPage(SettingsPage):
             self.sync(monitor)
             if control.feature.affects and not error:
                 self.refresh_later(monitor)
+            if control.feature.confirm == features.CONFIRM_INPUT and not error:
+                self.recheck_input(monitor, control)
 
         self.worker.submit(job, done, key=key)
 
@@ -332,14 +337,30 @@ class MonitorPage(SettingsPage):
             GLib.source_remove(self.settle_source)
         self.settle_source = GLib.timeout_add(SETTLE_MS, fire)
 
+    def recheck_input(self, monitor, control):
+        def fire(source):
+            self.recheck_sources.remove(source[0])
+            if monitor is self.current:
+                self.read_values(monitor, [control])
+            return False
+
+        for source in self.recheck_sources:
+            GLib.source_remove(source)
+        self.recheck_sources = []
+        for delay in INPUT_RECHECK_MS:
+            source = []
+            source.append(GLib.timeout_add(delay, fire, source))
+            self.recheck_sources.append(source[0])
+
     def confirmed(self, monitor, control, value):
         """Ask before doing something that is hard to undo without a picture or menu."""
         feature = control.feature
         if feature.confirm == features.CONFIRM_INPUT:
             question = _("Switch %(monitor)s to the input %(input)s?") % {
                 "monitor": monitor.title, "input": feature.option_name(value, _)}
-            hint = _("The monitor will no longer show this computer. If nothing is connected there, the "
-                     "screen stays black and you have to switch back with the buttons of the monitor.")
+            hint = _("The monitor will no longer show this computer. If nothing is connected there, some monitors "
+                     "return by themselves. Otherwise the screen stays black and you have to switch back "
+                     "with the buttons of the monitor.")
             button = _("Switch input")
         elif feature.confirm == features.CONFIRM_OSD_LOCK and value == feature.on_value:
             question = _("Lock the menu of %s?") % monitor.title

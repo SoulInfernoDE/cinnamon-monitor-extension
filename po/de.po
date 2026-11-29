@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cinnamon-monitor-extension 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:29+0100\n"
+"POT-Creation-Date: 2026-11-29 15:46+0100\n"
 "PO-Revision-Date: 2026-11-29 14:18+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -492,25 +492,25 @@ msgstr "Sprache des Monitormenüs"
 msgid "Lock the monitor menu"
 msgstr "Monitormenü sperren"
 
-#: src/cinnamon_monitor/settings_page.py:163
-#: src/cinnamon_monitor/settings_page.py:375
+#: src/cinnamon_monitor/settings_page.py:166
+#: src/cinnamon_monitor/settings_page.py:396
 msgid "Monitor"
 msgstr "Monitor"
 
-#: src/cinnamon_monitor/settings_page.py:168
+#: src/cinnamon_monitor/settings_page.py:171
 msgid "Search for monitors and read their values again"
 msgstr "Monitore suchen und ihre Werte neu lesen"
 
-#: src/cinnamon_monitor/settings_page.py:215
+#: src/cinnamon_monitor/settings_page.py:218
 msgid "Searching for monitors…"
 msgstr "Monitore werden gesucht …"
 
-#: src/cinnamon_monitor/settings_page.py:226
+#: src/cinnamon_monitor/settings_page.py:229
 #, python-format
 msgid "The monitors could not be read: %s"
 msgstr "Die Monitore konnten nicht gelesen werden: %s"
 
-#: src/cinnamon_monitor/settings_page.py:231
+#: src/cinnamon_monitor/settings_page.py:234
 msgid ""
 "No monitor answers over DDC/CI. Enable DDC/CI in the on-screen menu of the "
 "monitor. Built-in laptop displays do not support it."
@@ -518,7 +518,7 @@ msgstr ""
 "Kein Monitor antwortet über DDC/CI. Schalten Sie DDC/CI im Menü des Monitors "
 "ein. Eingebaute Notebook-Bildschirme unterstützen es nicht."
 
-#: src/cinnamon_monitor/settings_page.py:234
+#: src/cinnamon_monitor/settings_page.py:237
 msgid ""
 "No access to the monitor connections. Log out and back in after the "
 "installation; the i2c-dev kernel module must be loaded."
@@ -526,54 +526,54 @@ msgstr ""
 "Kein Zugriff auf die Monitoranschlüsse. Melden Sie sich nach der "
 "Installation ab und wieder an; das Kernelmodul i2c-dev muss geladen sein."
 
-#: src/cinnamon_monitor/settings_page.py:251
+#: src/cinnamon_monitor/settings_page.py:254
 msgid "Reading the values of the monitor…"
 msgstr "Werte des Monitors werden gelesen …"
 
-#: src/cinnamon_monitor/settings_page.py:258
-#: src/cinnamon_monitor/settings_page.py:269
+#: src/cinnamon_monitor/settings_page.py:261
+#: src/cinnamon_monitor/settings_page.py:272
 #, python-format
 msgid "The monitor could not be read: %s"
 msgstr "Der Monitor konnte nicht gelesen werden: %s"
 
-#: src/cinnamon_monitor/settings_page.py:262
+#: src/cinnamon_monitor/settings_page.py:265
 msgid "Changes take effect immediately and are stored in the monitor."
 msgstr "Änderungen wirken sofort und werden im Monitor gespeichert."
 
-#: src/cinnamon_monitor/settings_page.py:264
+#: src/cinnamon_monitor/settings_page.py:267
 msgid "This monitor does not offer any adjustable values."
 msgstr "Dieser Monitor bietet keine einstellbaren Werte an."
 
-#: src/cinnamon_monitor/settings_page.py:315
+#: src/cinnamon_monitor/settings_page.py:318
 #, python-format
 msgid "The value could not be set: %s"
 msgstr "Der Wert konnte nicht gesetzt werden: %s"
 
-#: src/cinnamon_monitor/settings_page.py:339
+#: src/cinnamon_monitor/settings_page.py:359
 #, python-format
 msgid "Switch %(monitor)s to the input %(input)s?"
 msgstr "%(monitor)s auf den Eingang %(input)s umschalten?"
 
-#: src/cinnamon_monitor/settings_page.py:341
+#: src/cinnamon_monitor/settings_page.py:361
 msgid ""
 "The monitor will no longer show this computer. If nothing is connected "
-"there, the screen stays black and you have to switch back with the buttons "
-"of the monitor."
+"there, some monitors return by themselves. Otherwise the screen stays black "
+"and you have to switch back with the buttons of the monitor."
 msgstr ""
 "Der Monitor zeigt danach diesen Computer nicht mehr an. Ist dort nichts "
-"angeschlossen, bleibt das Bild schwarz und Sie müssen mit den Tasten des "
-"Monitors zurückschalten."
+"angeschlossen, kehren manche Monitore von selbst zurück. Sonst bleibt das "
+"Bild schwarz und Sie müssen mit den Tasten des Monitors zurückschalten."
 
-#: src/cinnamon_monitor/settings_page.py:343
+#: src/cinnamon_monitor/settings_page.py:364
 msgid "Switch input"
 msgstr "Umschalten"
 
-#: src/cinnamon_monitor/settings_page.py:345
+#: src/cinnamon_monitor/settings_page.py:366
 #, python-format
 msgid "Lock the menu of %s?"
 msgstr "Menü von %s sperren?"
 
-#: src/cinnamon_monitor/settings_page.py:346
+#: src/cinnamon_monitor/settings_page.py:367
 msgid ""
 "The buttons of the monitor will no longer open its menu until you unlock it "
 "here. Without this computer you may not be able to unlock it."
@@ -581,14 +581,14 @@ msgstr ""
 "Die Tasten des Monitors öffnen sein Menü erst wieder, wenn Sie es hier "
 "entsperren. Ohne diesen Computer lässt es sich eventuell nicht entsperren."
 
-#: src/cinnamon_monitor/settings_page.py:348
+#: src/cinnamon_monitor/settings_page.py:369
 msgid "Lock menu"
 msgstr "Menü sperren"
 
-#: src/cinnamon_monitor/settings_page.py:354
+#: src/cinnamon_monitor/settings_page.py:375
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/cinnamon_monitor/settings_page.py:365
+#: src/cinnamon_monitor/settings_page.py:386
 msgid "contrast, sharpness, color, saturation, volume, input, hdmi, DDC"
 msgstr "Kontrast, Schärfe, Farbe, Sättigung, Lautstärke, Eingang, HDMI, DDC"

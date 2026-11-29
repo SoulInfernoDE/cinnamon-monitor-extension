@@ -41,8 +41,8 @@ can be controlled with over **DDC/CI**, as far as the monitor announces them:
 Download the `.deb` from the [latest release](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) and install it:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.1/cinnamon-monitor-extension_0.1.1_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.1_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.2/cinnamon-monitor-extension_0.1.2_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.2_all.deb
 ```
 
 Or build it yourself with `make deb` (the package ends up in `build/`). Close System Settings before opening it

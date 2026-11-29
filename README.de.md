@@ -42,8 +42,8 @@ an, mit denen sich der Monitor über **DDC/CI** steuern lässt, soweit der Monit
 Das `.deb` aus der [neuesten Version](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) laden und installieren:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.1/cinnamon-monitor-extension_0.1.1_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.1_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.2/cinnamon-monitor-extension_0.1.2_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.2_all.deb
 ```
 
 Oder selbst mit `make deb` bauen (das Paket liegt danach in `build/`). Offene Systemeinstellungen vor dem nächsten

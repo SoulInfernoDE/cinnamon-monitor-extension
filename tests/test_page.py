@@ -32,6 +32,12 @@ class Page(unittest.TestCase):
         context = vm.installed(self.monitors, skip_sleep=True)
         context.__enter__()
         self.addCleanup(context.__exit__, None, None, None)
+        # GTK only prints exceptions of callbacks, they have to fail the test
+        errors = []
+        hook = mock.patch.object(sys, "excepthook", lambda _type, value, _tb: errors.append(value))
+        hook.start()
+        self.addCleanup(lambda: self.assertEqual(errors, []))
+        self.addCleanup(hook.stop)
 
     def open(self):
         self.page = settings_page.MonitorPage()
@@ -115,6 +121,44 @@ class Page(unittest.TestCase):
             self.row(0x60).combo.set_active_id("17")
         self.settle()
         self.assertEqual(self.monitors[0].writes, [(0x60, 0x11)])
+
+    def test_display_follows_when_the_monitor_returns_by_itself(self):
+        # Without a signal on the new input the monitor of the first user goes back after 2-3 s
+        with mock.patch.object(settings_page, "INPUT_RECHECK_MS", (300, 1200)):
+            self.open()
+            with self.answer(Gtk.ResponseType.OK):
+                self.row(0x60).combo.set_active_id("17")
+            self.settle(0.6)
+            self.assertEqual(self.row(0x60).combo.get_active_id(), "17")
+            self.monitors[0].values[0x60][0] = 0x0F
+            self.settle(1.2)
+            self.assertEqual(self.row(0x60).combo.get_active_id(), "15")
+            self.assertEqual(self.page.recheck_sources, [])
+            self.assertEqual(self.monitors[0].writes, [(0x60, 0x11)])
+
+    def test_only_the_last_input_change_is_followed(self):
+        with mock.patch.object(settings_page, "INPUT_RECHECK_MS", (400, 800)):
+            self.open()
+            with self.answer(Gtk.ResponseType.OK):
+                self.row(0x60).combo.set_active_id("17")
+                self.settle(0.3)
+                self.row(0x60).combo.set_active_id("18")
+                self.settle(0.3)
+            self.assertEqual(len(self.page.recheck_sources), 2)
+            self.settle(1.0)
+            self.assertEqual(self.page.recheck_sources, [])
+            self.assertEqual(self.monitors[0].writes, [(0x60, 0x11), (0x60, 0x12)])
+
+    def test_unreachable_after_switching_the_input(self):
+        with mock.patch.object(settings_page, "INPUT_RECHECK_MS", (200,)):
+            self.open()
+            with self.answer(Gtk.ResponseType.OK):
+                self.row(0x60).combo.set_active_id("17")
+            self.settle(0.1)
+            self.monitors[0].dead = True
+            self.settle(0.8)
+            self.assertEqual(self.row(0x60).combo.get_active_id(), "17")
+            self.assertEqual(self.page.recheck_sources, [])
 
     def test_osd_lock_needs_confirmation_but_unlocking_does_not(self):
         self.open()

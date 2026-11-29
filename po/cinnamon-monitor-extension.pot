@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: cinnamon-monitor-extension 0.1.1\n"
+"Project-Id-Version: cinnamon-monitor-extension 0.1.2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 15:29+0100\n"
+"POT-Creation-Date: 2026-11-29 15:46+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME\n"
 "Language-Team: LANGUAGE\n"
@@ -494,94 +494,94 @@ msgstr ""
 msgid "Lock the monitor menu"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:163
-#: src/cinnamon_monitor/settings_page.py:375
+#: src/cinnamon_monitor/settings_page.py:166
+#: src/cinnamon_monitor/settings_page.py:396
 msgid "Monitor"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:168
+#: src/cinnamon_monitor/settings_page.py:171
 msgid "Search for monitors and read their values again"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:215
+#: src/cinnamon_monitor/settings_page.py:218
 msgid "Searching for monitors…"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:226
+#: src/cinnamon_monitor/settings_page.py:229
 #, python-format
 msgid "The monitors could not be read: %s"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:231
+#: src/cinnamon_monitor/settings_page.py:234
 msgid ""
 "No monitor answers over DDC/CI. Enable DDC/CI in the on-screen menu of the "
 "monitor. Built-in laptop displays do not support it."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:234
+#: src/cinnamon_monitor/settings_page.py:237
 msgid ""
 "No access to the monitor connections. Log out and back in after the "
 "installation; the i2c-dev kernel module must be loaded."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:251
+#: src/cinnamon_monitor/settings_page.py:254
 msgid "Reading the values of the monitor…"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:258
-#: src/cinnamon_monitor/settings_page.py:269
+#: src/cinnamon_monitor/settings_page.py:261
+#: src/cinnamon_monitor/settings_page.py:272
 #, python-format
 msgid "The monitor could not be read: %s"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:262
+#: src/cinnamon_monitor/settings_page.py:265
 msgid "Changes take effect immediately and are stored in the monitor."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:264
+#: src/cinnamon_monitor/settings_page.py:267
 msgid "This monitor does not offer any adjustable values."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:315
+#: src/cinnamon_monitor/settings_page.py:318
 #, python-format
 msgid "The value could not be set: %s"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:339
+#: src/cinnamon_monitor/settings_page.py:359
 #, python-format
 msgid "Switch %(monitor)s to the input %(input)s?"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:341
+#: src/cinnamon_monitor/settings_page.py:361
 msgid ""
 "The monitor will no longer show this computer. If nothing is connected "
-"there, the screen stays black and you have to switch back with the buttons "
-"of the monitor."
+"there, some monitors return by themselves. Otherwise the screen stays black "
+"and you have to switch back with the buttons of the monitor."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:343
+#: src/cinnamon_monitor/settings_page.py:364
 msgid "Switch input"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:345
+#: src/cinnamon_monitor/settings_page.py:366
 #, python-format
 msgid "Lock the menu of %s?"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:346
+#: src/cinnamon_monitor/settings_page.py:367
 msgid ""
 "The buttons of the monitor will no longer open its menu until you unlock it "
 "here. Without this computer you may not be able to unlock it."
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:348
+#: src/cinnamon_monitor/settings_page.py:369
 msgid "Lock menu"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:354
+#: src/cinnamon_monitor/settings_page.py:375
 msgid "Cancel"
 msgstr ""
 
-#: src/cinnamon_monitor/settings_page.py:365
+#: src/cinnamon_monitor/settings_page.py:386
 msgid "contrast, sharpness, color, saturation, volume, input, hdmi, DDC"
 msgstr ""
