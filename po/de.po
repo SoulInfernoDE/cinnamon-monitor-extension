@@ -1,0 +1,594 @@
+# German translation for cinnamon-monitor-extension.
+# This file is distributed under the same license as the cinnamon-monitor-extension package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cinnamon-monitor-extension 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 14:31+0100\n"
+"PO-Revision-Date: 2026-11-29 14:18+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/cinnamon_monitor/features.py:11
+msgid "Picture"
+msgstr "Bild"
+
+#: src/cinnamon_monitor/features.py:12
+msgid "Color"
+msgstr "Farbe"
+
+#: src/cinnamon_monitor/features.py:13
+msgid "Monitor sound"
+msgstr "Ton des Monitors"
+
+#: src/cinnamon_monitor/features.py:14
+msgid "Input and monitor menu"
+msgstr "Eingang und Monitormenü"
+
+#: src/cinnamon_monitor/features.py:18
+msgid "sRGB"
+msgstr "sRGB"
+
+#: src/cinnamon_monitor/features.py:18
+msgid "Native"
+msgstr "Nativ"
+
+#: src/cinnamon_monitor/features.py:18
+msgid "4000 K"
+msgstr "4000 K"
+
+#: src/cinnamon_monitor/features.py:18
+msgid "5000 K"
+msgstr "5000 K"
+
+#: src/cinnamon_monitor/features.py:19
+msgid "6500 K"
+msgstr "6500 K"
+
+#: src/cinnamon_monitor/features.py:19
+msgid "7500 K"
+msgstr "7500 K"
+
+#: src/cinnamon_monitor/features.py:19
+msgid "8200 K"
+msgstr "8200 K"
+
+#: src/cinnamon_monitor/features.py:19
+msgid "9300 K"
+msgstr "9300 K"
+
+#: src/cinnamon_monitor/features.py:20
+msgid "10000 K"
+msgstr "10000 K"
+
+#: src/cinnamon_monitor/features.py:20
+msgid "11500 K"
+msgstr "11500 K"
+
+#: src/cinnamon_monitor/features.py:20
+msgid "User 1"
+msgstr "Benutzer 1"
+
+#: src/cinnamon_monitor/features.py:20
+msgid "User 2"
+msgstr "Benutzer 2"
+
+#: src/cinnamon_monitor/features.py:21
+msgid "User 3"
+msgstr "Benutzer 3"
+
+#: src/cinnamon_monitor/features.py:25
+msgid "Standard"
+msgstr "Standard"
+
+#: src/cinnamon_monitor/features.py:25
+msgid "Productivity"
+msgstr "Büro"
+
+#: src/cinnamon_monitor/features.py:25
+msgid "Mixed"
+msgstr "Gemischt"
+
+#: src/cinnamon_monitor/features.py:25
+msgid "Movie"
+msgstr "Film"
+
+#: src/cinnamon_monitor/features.py:26
+msgid "User defined"
+msgstr "Benutzerdefiniert"
+
+#: src/cinnamon_monitor/features.py:26
+msgid "Games"
+msgstr "Spiele"
+
+#: src/cinnamon_monitor/features.py:26
+msgid "Sports"
+msgstr "Sport"
+
+#: src/cinnamon_monitor/features.py:26
+msgid "Professional"
+msgstr "Professionell"
+
+#: src/cinnamon_monitor/features.py:27
+msgid "Standard (low power)"
+msgstr "Standard (wenig Energie)"
+
+#: src/cinnamon_monitor/features.py:27
+msgid "Standard (medium power)"
+msgstr "Standard (mittlere Energie)"
+
+#: src/cinnamon_monitor/features.py:27
+msgid "Demonstration"
+msgstr "Vorführung"
+
+#: src/cinnamon_monitor/features.py:28
+msgid "Dynamic contrast"
+msgstr "Dynamischer Kontrast"
+
+#: src/cinnamon_monitor/features.py:32
+msgid "No scaling"
+msgstr "Keine Skalierung"
+
+#: src/cinnamon_monitor/features.py:32
+msgid "Fill, keep aspect ratio"
+msgstr "Füllen, Seitenverhältnis beibehalten"
+
+#: src/cinnamon_monitor/features.py:32
+msgid "Fill height"
+msgstr "Höhe füllen"
+
+#: src/cinnamon_monitor/features.py:33
+msgid "Fill width"
+msgstr "Breite füllen"
+
+#: src/cinnamon_monitor/features.py:33
+msgid "Fill height, keep aspect ratio"
+msgstr "Höhe füllen, Seitenverhältnis beibehalten"
+
+#: src/cinnamon_monitor/features.py:34
+msgid "Fill width, keep aspect ratio"
+msgstr "Breite füllen, Seitenverhältnis beibehalten"
+
+#: src/cinnamon_monitor/features.py:34
+msgid "Linear"
+msgstr "Linear"
+
+#: src/cinnamon_monitor/features.py:35
+msgid "Anamorphic, squeezed"
+msgstr "Anamorph, gestaucht"
+
+#: src/cinnamon_monitor/features.py:35
+msgid "Anamorphic, stretched"
+msgstr "Anamorph, gestreckt"
+
+#: src/cinnamon_monitor/features.py:40
+msgid "Composite 1"
+msgstr "Composite 1"
+
+#: src/cinnamon_monitor/features.py:40
+msgid "Composite 2"
+msgstr "Composite 2"
+
+#: src/cinnamon_monitor/features.py:41
+msgid "Tuner 1"
+msgstr "Tuner 1"
+
+#: src/cinnamon_monitor/features.py:41
+msgid "Tuner 2"
+msgstr "Tuner 2"
+
+#: src/cinnamon_monitor/features.py:41
+msgid "Tuner 3"
+msgstr "Tuner 3"
+
+#: src/cinnamon_monitor/features.py:42
+msgid "Component 1"
+msgstr "Component 1"
+
+#: src/cinnamon_monitor/features.py:42
+msgid "Component 2"
+msgstr "Component 2"
+
+#: src/cinnamon_monitor/features.py:42
+msgid "Component 3"
+msgstr "Component 3"
+
+#: src/cinnamon_monitor/features.py:48
+msgid "Chinese (traditional)"
+msgstr "Chinesisch (traditionell)"
+
+#: src/cinnamon_monitor/features.py:48
+msgid "English"
+msgstr "Englisch"
+
+#: src/cinnamon_monitor/features.py:48
+msgid "French"
+msgstr "Französisch"
+
+#: src/cinnamon_monitor/features.py:48
+msgid "German"
+msgstr "Deutsch"
+
+#: src/cinnamon_monitor/features.py:49
+msgid "Italian"
+msgstr "Italienisch"
+
+#: src/cinnamon_monitor/features.py:49
+msgid "Japanese"
+msgstr "Japanisch"
+
+#: src/cinnamon_monitor/features.py:49
+msgid "Korean"
+msgstr "Koreanisch"
+
+#: src/cinnamon_monitor/features.py:49
+msgid "Portuguese (Portugal)"
+msgstr "Portugiesisch (Portugal)"
+
+#: src/cinnamon_monitor/features.py:50
+msgid "Russian"
+msgstr "Russisch"
+
+#: src/cinnamon_monitor/features.py:50
+msgid "Spanish"
+msgstr "Spanisch"
+
+#: src/cinnamon_monitor/features.py:50
+msgid "Swedish"
+msgstr "Schwedisch"
+
+#: src/cinnamon_monitor/features.py:50
+msgid "Turkish"
+msgstr "Türkisch"
+
+#: src/cinnamon_monitor/features.py:51
+msgid "Chinese (simplified)"
+msgstr "Chinesisch (vereinfacht)"
+
+#: src/cinnamon_monitor/features.py:51
+msgid "Portuguese (Brazil)"
+msgstr "Portugiesisch (Brasilien)"
+
+#: src/cinnamon_monitor/features.py:51
+msgid "Arabic"
+msgstr "Arabisch"
+
+#: src/cinnamon_monitor/features.py:52
+msgid "Bulgarian"
+msgstr "Bulgarisch"
+
+#: src/cinnamon_monitor/features.py:52
+msgid "Croatian"
+msgstr "Kroatisch"
+
+#: src/cinnamon_monitor/features.py:52
+msgid "Czech"
+msgstr "Tschechisch"
+
+#: src/cinnamon_monitor/features.py:52
+msgid "Danish"
+msgstr "Dänisch"
+
+#: src/cinnamon_monitor/features.py:53
+msgid "Dutch"
+msgstr "Niederländisch"
+
+#: src/cinnamon_monitor/features.py:53
+msgid "Estonian"
+msgstr "Estnisch"
+
+#: src/cinnamon_monitor/features.py:53
+msgid "Finnish"
+msgstr "Finnisch"
+
+#: src/cinnamon_monitor/features.py:53
+msgid "Greek"
+msgstr "Griechisch"
+
+#: src/cinnamon_monitor/features.py:54
+msgid "Hebrew"
+msgstr "Hebräisch"
+
+#: src/cinnamon_monitor/features.py:54
+msgid "Hindi"
+msgstr "Hindi"
+
+#: src/cinnamon_monitor/features.py:54
+msgid "Hungarian"
+msgstr "Ungarisch"
+
+#: src/cinnamon_monitor/features.py:54
+msgid "Latvian"
+msgstr "Lettisch"
+
+#: src/cinnamon_monitor/features.py:55
+msgid "Lithuanian"
+msgstr "Litauisch"
+
+#: src/cinnamon_monitor/features.py:55
+msgid "Norwegian"
+msgstr "Norwegisch"
+
+#: src/cinnamon_monitor/features.py:55
+msgid "Polish"
+msgstr "Polnisch"
+
+#: src/cinnamon_monitor/features.py:55
+msgid "Romanian"
+msgstr "Rumänisch"
+
+#: src/cinnamon_monitor/features.py:56
+msgid "Serbian"
+msgstr "Serbisch"
+
+#: src/cinnamon_monitor/features.py:56
+msgid "Slovak"
+msgstr "Slowakisch"
+
+#: src/cinnamon_monitor/features.py:56
+msgid "Slovenian"
+msgstr "Slowenisch"
+
+#: src/cinnamon_monitor/features.py:56
+msgid "Thai"
+msgstr "Thailändisch"
+
+#: src/cinnamon_monitor/features.py:57
+msgid "Ukrainian"
+msgstr "Ukrainisch"
+
+#: src/cinnamon_monitor/features.py:57
+msgid "Vietnamese"
+msgstr "Vietnamesisch"
+
+#: src/cinnamon_monitor/features.py:125
+#, python-format
+msgid "Value %s"
+msgstr "Wert %s"
+
+#: src/cinnamon_monitor/features.py:175
+msgid "Picture mode"
+msgstr "Bildmodus"
+
+#: src/cinnamon_monitor/features.py:176
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: src/cinnamon_monitor/features.py:177
+msgid "Sharpness"
+msgstr "Schärfe"
+
+#: src/cinnamon_monitor/features.py:178
+msgid "Gamma"
+msgstr "Gamma"
+
+#: src/cinnamon_monitor/features.py:179
+msgid "Image scaling"
+msgstr "Bildskalierung"
+
+#: src/cinnamon_monitor/features.py:181
+msgid "Color preset"
+msgstr "Farbvoreinstellung"
+
+#: src/cinnamon_monitor/features.py:182
+msgid "Color temperature"
+msgstr "Farbtemperatur"
+
+#: src/cinnamon_monitor/features.py:183
+msgid "Red gain"
+msgstr "Rotverstärkung"
+
+#: src/cinnamon_monitor/features.py:184
+msgid "Green gain"
+msgstr "Grünverstärkung"
+
+#: src/cinnamon_monitor/features.py:185
+msgid "Blue gain"
+msgstr "Blauverstärkung"
+
+#: src/cinnamon_monitor/features.py:186
+msgid "Red black level"
+msgstr "Schwarzwert Rot"
+
+#: src/cinnamon_monitor/features.py:187
+msgid "Green black level"
+msgstr "Schwarzwert Grün"
+
+#: src/cinnamon_monitor/features.py:188
+msgid "Blue black level"
+msgstr "Schwarzwert Blau"
+
+#: src/cinnamon_monitor/features.py:189
+msgid "Saturation"
+msgstr "Farbsättigung"
+
+#: src/cinnamon_monitor/features.py:190
+msgid "Hue"
+msgstr "Farbton"
+
+#: src/cinnamon_monitor/features.py:191
+msgid "Red saturation"
+msgstr "Sättigung Rot"
+
+#: src/cinnamon_monitor/features.py:192
+msgid "Yellow saturation"
+msgstr "Sättigung Gelb"
+
+#: src/cinnamon_monitor/features.py:193
+msgid "Green saturation"
+msgstr "Sättigung Grün"
+
+#: src/cinnamon_monitor/features.py:194
+msgid "Cyan saturation"
+msgstr "Sättigung Cyan"
+
+#: src/cinnamon_monitor/features.py:195
+msgid "Blue saturation"
+msgstr "Sättigung Blau"
+
+#: src/cinnamon_monitor/features.py:196
+msgid "Magenta saturation"
+msgstr "Sättigung Magenta"
+
+#: src/cinnamon_monitor/features.py:197
+msgid "Red hue"
+msgstr "Farbton Rot"
+
+#: src/cinnamon_monitor/features.py:198
+msgid "Yellow hue"
+msgstr "Farbton Gelb"
+
+#: src/cinnamon_monitor/features.py:199
+msgid "Green hue"
+msgstr "Farbton Grün"
+
+#: src/cinnamon_monitor/features.py:200
+msgid "Cyan hue"
+msgstr "Farbton Cyan"
+
+#: src/cinnamon_monitor/features.py:201
+msgid "Blue hue"
+msgstr "Farbton Blau"
+
+#: src/cinnamon_monitor/features.py:202
+msgid "Magenta hue"
+msgstr "Farbton Magenta"
+
+#: src/cinnamon_monitor/features.py:204
+msgid "Volume"
+msgstr "Lautstärke"
+
+#: src/cinnamon_monitor/features.py:205
+msgid "Mute"
+msgstr "Stummschalten"
+
+#: src/cinnamon_monitor/features.py:206
+msgid "Microphone volume"
+msgstr "Mikrofonlautstärke"
+
+#: src/cinnamon_monitor/features.py:207
+msgid "Treble"
+msgstr "Höhen"
+
+#: src/cinnamon_monitor/features.py:208
+msgid "Bass"
+msgstr "Bässe"
+
+#: src/cinnamon_monitor/features.py:210
+msgid "Input source"
+msgstr "Eingangsquelle"
+
+#: src/cinnamon_monitor/features.py:211
+msgid "Language of the monitor menu"
+msgstr "Sprache des Monitormenüs"
+
+#: src/cinnamon_monitor/features.py:212
+msgid "Lock the monitor menu"
+msgstr "Monitormenü sperren"
+
+#: src/cinnamon_monitor/settings_page.py:163
+#: src/cinnamon_monitor/settings_page.py:375
+msgid "Monitor"
+msgstr "Monitor"
+
+#: src/cinnamon_monitor/settings_page.py:168
+msgid "Search for monitors and read their values again"
+msgstr "Monitore suchen und ihre Werte neu lesen"
+
+#: src/cinnamon_monitor/settings_page.py:215
+msgid "Searching for monitors…"
+msgstr "Monitore werden gesucht …"
+
+#: src/cinnamon_monitor/settings_page.py:226
+#, python-format
+msgid "The monitors could not be read: %s"
+msgstr "Die Monitore konnten nicht gelesen werden: %s"
+
+#: src/cinnamon_monitor/settings_page.py:231
+msgid ""
+"No monitor answers over DDC/CI. Enable DDC/CI in the on-screen menu of the "
+"monitor. Built-in laptop displays do not support it."
+msgstr ""
+"Kein Monitor antwortet über DDC/CI. Schalten Sie DDC/CI im Menü des Monitors "
+"ein. Eingebaute Notebook-Bildschirme unterstützen es nicht."
+
+#: src/cinnamon_monitor/settings_page.py:234
+msgid ""
+"No access to the monitor connections. Log out and back in after the "
+"installation; the i2c-dev kernel module must be loaded."
+msgstr ""
+"Kein Zugriff auf die Monitoranschlüsse. Melden Sie sich nach der "
+"Installation ab und wieder an; das Kernelmodul i2c-dev muss geladen sein."
+
+#: src/cinnamon_monitor/settings_page.py:251
+msgid "Reading the values of the monitor…"
+msgstr "Werte des Monitors werden gelesen …"
+
+#: src/cinnamon_monitor/settings_page.py:258
+#: src/cinnamon_monitor/settings_page.py:269
+#, python-format
+msgid "The monitor could not be read: %s"
+msgstr "Der Monitor konnte nicht gelesen werden: %s"
+
+#: src/cinnamon_monitor/settings_page.py:262
+msgid "Changes take effect immediately and are stored in the monitor."
+msgstr "Änderungen wirken sofort und werden im Monitor gespeichert."
+
+#: src/cinnamon_monitor/settings_page.py:264
+msgid "This monitor does not offer any adjustable values."
+msgstr "Dieser Monitor bietet keine einstellbaren Werte an."
+
+#: src/cinnamon_monitor/settings_page.py:315
+#, python-format
+msgid "The value could not be set: %s"
+msgstr "Der Wert konnte nicht gesetzt werden: %s"
+
+#: src/cinnamon_monitor/settings_page.py:339
+#, python-format
+msgid "Switch %(monitor)s to the input %(input)s?"
+msgstr "%(monitor)s auf den Eingang %(input)s umschalten?"
+
+#: src/cinnamon_monitor/settings_page.py:341
+msgid ""
+"The monitor will no longer show this computer. If nothing is connected "
+"there, the screen stays black and you have to switch back with the buttons "
+"of the monitor."
+msgstr ""
+"Der Monitor zeigt danach diesen Computer nicht mehr an. Ist dort nichts "
+"angeschlossen, bleibt das Bild schwarz und Sie müssen mit den Tasten des "
+"Monitors zurückschalten."
+
+#: src/cinnamon_monitor/settings_page.py:343
+msgid "Switch input"
+msgstr "Umschalten"
+
+#: src/cinnamon_monitor/settings_page.py:345
+#, python-format
+msgid "Lock the menu of %s?"
+msgstr "Menü von %s sperren?"
+
+#: src/cinnamon_monitor/settings_page.py:346
+msgid ""
+"The buttons of the monitor will no longer open its menu until you unlock it "
+"here. Without this computer you may not be able to unlock it."
+msgstr ""
+"Die Tasten des Monitors öffnen sein Menü erst wieder, wenn Sie es hier "
+"entsperren. Ohne diesen Computer lässt es sich eventuell nicht entsperren."
+
+#: src/cinnamon_monitor/settings_page.py:348
+msgid "Lock menu"
+msgstr "Menü sperren"
+
+#: src/cinnamon_monitor/settings_page.py:354
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/cinnamon_monitor/settings_page.py:365
+msgid "contrast, sharpness, color, saturation, volume, input, hdmi, DDC"
+msgstr "Kontrast, Schärfe, Farbe, Sättigung, Lautstärke, Eingang, HDMI, DDC"

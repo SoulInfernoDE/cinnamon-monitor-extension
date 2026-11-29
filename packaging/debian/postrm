@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+if [ "$1" = remove ] || [ "$1" = purge ] || [ "$1" = abort-install ] || [ "$1" = disappear ]; then
+    dpkg-divert --package cinnamon-monitor-extension --rename \
+        --divert /usr/share/cinnamon/cinnamon-settings/modules/cs_display.py.distrib \
+        --remove /usr/share/cinnamon/cinnamon-settings/modules/cs_display.py
+    rm -rf /usr/lib/cinnamon-monitor-extension/cinnamon_monitor/__pycache__ \
+        /usr/lib/cinnamon-monitor-extension/cinnamon_monitor/energy_shared/__pycache__
+    if command -v udevadm >/dev/null 2>&1; then
+        udevadm control --reload-rules 2>/dev/null || true
+    fi
+fi

@@ -1,0 +1,16 @@
+Package: cinnamon-monitor-extension
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Section: x11
+Priority: optional
+Depends: cinnamon (>= 6.0), python3, python3-gi, python3-xlib, python3-xapp, gir1.2-gtk-3.0, gir1.2-glib-2.0
+Suggests: cinnamon-energy-extension
+Description: Monitor controls (DDC/CI) for the Cinnamon display settings
+ Adds a "Monitor" page to Display in the Cinnamon System Settings. It offers
+ what each monitor announces over DDC/CI: contrast, sharpness, color presets
+ and temperature, RGB gain and black level, saturation, picture mode, volume,
+ input source and more.
+ .
+ Brightness and dimming are not part of this package, see
+ cinnamon-energy-extension. Both can be installed side by side.
