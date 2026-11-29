@@ -63,6 +63,12 @@ class Transfers(Base):
         virtual.fault_rate = 0.4
         self.assertEqual(bus_mod.MonitorBus(20).read_capabilities(), vm.FULL_CAPS)
 
+    def test_capabilities_survive_a_long_disturbance(self):
+        virtual = vm.full_monitor()
+        self.use(virtual)
+        virtual.faults = [lambda reply: vm.NULL_MESSAGE] * (bus_mod.READ_ATTEMPTS + 5)
+        self.assertEqual(bus_mod.MonitorBus(20).read_capabilities(), vm.FULL_CAPS)
+
     def test_unsupported_code(self):
         self.use(vm.full_monitor())
         with self.assertRaises(bus_mod.UnsupportedVCP):
@@ -86,6 +92,18 @@ class Transfers(Base):
         for code in BLOCKED + list(range(0xE0, 0x100)):
             with self.assertRaises(bus_mod.DDCError):
                 bus.write_vcp(code, 1)
+        self.assertEqual(virtual.writes, [])
+
+    def test_closed_bus(self):
+        virtual = vm.full_monitor()
+        self.use(virtual)
+        bus = bus_mod.MonitorBus(20)
+        bus.close()
+        bus.close()
+        self.assertIsNone(bus.read_edid())
+        for call in (lambda: bus.read_vcp(0x12), bus.read_capabilities, lambda: bus.write_vcp(0x12, 1)):
+            with self.assertRaises(bus_mod.DDCError):
+                call()
         self.assertEqual(virtual.writes, [])
 
     def test_unplugged(self):
@@ -201,6 +219,20 @@ class Discovery(Base):
         found = monitor_mod.discover()
         self.assertEqual([(m.output, m.bus.number) for m in found], [("DP-2", 21), ("DP-1", 20)])
         self.assertEqual(found[0].title, "TST Full 27 (DP-2)")
+
+    def test_identical_monitors_are_matched_in_natural_order(self):
+        first, second = vm.full_monitor(20), vm.full_monitor(21)
+        self.use(first, second, outputs=[("DisplayPort-10", first.edid, False),
+                                         ("DisplayPort-8", first.edid, True)])
+        found = {m.bus.number: m.output for m in monitor_mod.discover()}
+        self.assertEqual(found, {20: "DisplayPort-8", 21: "DisplayPort-10"})
+
+    def test_identical_monitors_are_not_guessed(self):
+        first, second = vm.full_monitor(20), vm.full_monitor(21)
+        first.silent = True
+        self.use(first, second, connectors={20: ("DP-1", True), 21: ("DP-2", True)},
+                 outputs=[("DisplayPort-0", first.edid, True), ("DisplayPort-1", first.edid, False)])
+        self.assertEqual([m.title for m in monitor_mod.discover()], ["TST Full 27 (DP-2)"])
 
     def test_two_channels_of_one_connector(self):
         aux, legacy = vm.full_monitor(20), vm.full_monitor(21)

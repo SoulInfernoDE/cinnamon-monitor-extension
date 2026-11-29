@@ -24,6 +24,8 @@ log = logging.getLogger(__name__)
 DDCError = ddc.DDCError
 
 READ_ATTEMPTS = 8
+# One lost fragment would make the whole page fail, so be more patient there
+CAPS_ATTEMPTS = 24
 LOCK_TIMEOUT = 3.0
 # Longest fragment of a capabilities reply: 32 bytes data + 6 bytes framing
 CAPS_REPLY_SIZE = 38
@@ -103,6 +105,8 @@ class MonitorBus(ddc.Bus):
         with self.lock:
             deadline = time.monotonic() + LOCK_TIMEOUT
             while True:
+                if self.fd < 0:
+                    raise DDCError("i2c-%d: the bus has been closed" % self.number)
                 try:
                     fcntl.flock(self.fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
                     break
@@ -115,10 +119,10 @@ class MonitorBus(ddc.Bus):
             finally:
                 fcntl.flock(self.fd, fcntl.LOCK_UN)
 
-    def _transaction(self, request, reply_size, delay, parse):
+    def _transaction(self, request, reply_size, delay, parse, attempts=READ_ATTEMPTS):
         """Send a request until it is answered properly and return parse(payload)."""
         error = None
-        for attempt in range(READ_ATTEMPTS):
+        for attempt in range(attempts):
             try:
                 with self.exclusive():
                     self._write_ddc(request)
@@ -132,7 +136,7 @@ class MonitorBus(ddc.Bus):
                 error = e
                 log.debug("i2c-%d: attempt %d: %s", self.number, attempt + 1, e)
                 # Growing, uneven pauses so two programs do not collide in lockstep
-                time.sleep(ddc.DELAY_AFTER_WRITE * (1 + 0.37 * attempt))
+                time.sleep(ddc.DELAY_AFTER_WRITE * (1 + 0.37 * (attempt % READ_ATTEMPTS)))
         raise DDCError("i2c-%d: %s" % (self.number, error))
 
     def read_vcp(self, code):
@@ -146,7 +150,7 @@ class MonitorBus(ddc.Bus):
             offset = len(data)
             part = self._transaction([0xF3, offset >> 8, offset & 0xFF], CAPS_REPLY_SIZE,
                                      DELAY_BEFORE_CAPS_READ,
-                                     lambda payload: parse_caps_reply(payload, offset))
+                                     lambda payload: parse_caps_reply(payload, offset), CAPS_ATTEMPTS)
             if not part:
                 break
             data += part

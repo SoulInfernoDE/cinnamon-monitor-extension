@@ -41,8 +41,8 @@ can be controlled with over **DDC/CI**, as far as the monitor announces them:
 Download the `.deb` from the [latest release](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) and install it:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.2/cinnamon-monitor-extension_0.1.2_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.2_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.3/cinnamon-monitor-extension_0.1.3_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.3_all.deb
 ```
 
 Or build it yourself with `make deb` (the package ends up in `build/`). Close System Settings before opening it
@@ -68,6 +68,10 @@ The original `cs_display.py` is restored automatically. Values set in the monito
 
 Every transfer holds an `flock()` on the i2c device, as `ddcutil` can do, too. Every reply is checked completely
 (sender, length, value code, checksum) and the request is repeated if it does not match.
+
+The lock only helps against programs that use it, too. The brightness service of cinnamon-energy-extension 1.1.0 does
+not yet. In normal use both get along; if both talk to the monitor without a pause, opening the tab can fail (press the
+refresh button then) and the service can briefly report that the monitor does not respond.
 
 ## Development
 

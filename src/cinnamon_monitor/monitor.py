@@ -171,16 +171,25 @@ def discover():
             continue
         if connector:
             seen.add(connector)
-        monitor = Monitor(bus, block, connector)
-        # Identical monitors are assigned in bus order
-        for entry in outputs:
-            if entry[1] == block:
-                monitor.output, monitor.primary = entry[0], entry[2]
-                outputs.remove(entry)
-                break
-        monitors.append(monitor)
+        monitors.append(Monitor(bus, block, connector))
+    assign_outputs(monitors, outputs)
     monitors.sort(key=lambda m: (not m.primary, m.output))
     return monitors
+
+
+def assign_outputs(monitors, outputs):
+    """Give the monitors the names of their X outputs, matched by EDID.
+
+    Identical monitors are told apart by bus order, as the sister project does.
+    If some of them do not answer that would be guesswork, so they keep the
+    name of their connector.
+    """
+    for block in {m.block for m in monitors}:
+        same = [m for m in monitors if m.block == block]
+        names = sorted((o for o in outputs if o[1] == block), key=lambda o: ddc.natural_key(o[0]))
+        if len(same) == len(names):
+            for monitor, (name, _block, primary) in zip(same, names):
+                monitor.output, monitor.primary = name, primary
 
 
 def answers(bus):

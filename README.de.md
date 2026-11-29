@@ -42,8 +42,8 @@ an, mit denen sich der Monitor über **DDC/CI** steuern lässt, soweit der Monit
 Das `.deb` aus der [neuesten Version](https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/latest) laden und installieren:
 
 ```bash
-wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.2/cinnamon-monitor-extension_0.1.2_all.deb
-sudo apt install ./cinnamon-monitor-extension_0.1.2_all.deb
+wget https://github.com/SoulInfernoDE/cinnamon-monitor-extension/releases/download/v0.1.3/cinnamon-monitor-extension_0.1.3_all.deb
+sudo apt install ./cinnamon-monitor-extension_0.1.3_all.deb
 ```
 
 Oder selbst mit `make deb` bauen (das Paket liegt danach in `build/`). Offene Systemeinstellungen vor dem nächsten
@@ -69,6 +69,10 @@ Die originale `cs_display.py` wird automatisch wiederhergestellt. Im Monitor ges
 
 Jede Übertragung hält einen `flock()` auf das i2c-Gerät, was auch `ddcutil` kann. Jede Antwort wird vollständig
 geprüft (Absender, Länge, Wertcode, Prüfsumme) und die Anfrage wiederholt, wenn sie nicht passt.
+
+Die Sperre hilft nur gegen Programme, die sie ebenfalls benutzen. Der Helligkeitsdienst der cinnamon-energy-extension
+1.1.0 tut das noch nicht. Im Normalbetrieb vertragen sich beide; sprechen beide den Monitor pausenlos an, kann das
+Öffnen des Reiters scheitern (dann neu einlesen) und der Dienst kurz melden, dass der Monitor nicht antwortet.
 
 ## Entwicklung
 
