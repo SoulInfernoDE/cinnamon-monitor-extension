@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="1" stop-color="#182038"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa7c7"/>
+      <stop offset="1" stop-color="#66749a"/>
+    </linearGradient>
+  </defs>
+  <!-- stand -->
+  <path d="M54 96h20l4 14H50z" fill="#66749a"/>
+  <rect x="36" y="108" width="56" height="8" rx="4" fill="#8492b5"/>
+  <!-- monitor -->
+  <rect x="6" y="12" width="116" height="86" rx="10" fill="url(#frame)"/>
+  <rect x="13" y="19" width="102" height="72" rx="5" fill="url(#screen)"/>
+  <!-- sliders for red, green and blue -->
+  <g stroke-linecap="round" stroke-width="5">
+    <path d="M27 37h74M27 55h74M27 73h74" stroke="#46547f"/>
+    <path d="M27 37h50" stroke="#ff6b6b"/>
+    <path d="M27 55h24" stroke="#51d88a"/>
+    <path d="M27 73h62" stroke="#5aa9ff"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="77" cy="37" r="7"/>
+    <circle cx="51" cy="55" r="7"/>
+    <circle cx="89" cy="73" r="7"/>
+  </g>
+</svg>
