@@ -1,8 +1,8 @@
+<h1 align="center">Cinnamon Monitor Extension</h1>
+
 <p align="center">
   <img src="docs/logo.svg" width="128" alt="Logo der Cinnamon Monitor Extension">
 </p>
-
-<h1 align="center">Cinnamon Monitor Extension</h1>
 
 [English](README.md)
 
