@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="Logo der Cinnamon Monitor Extension">
 </p>
 
-[English](README.md)
+<p align="center">
+  <a href="README.md">English</a>
+</p>
 
 Inoffiziell, nicht mit Linux Mint verbunden.
 

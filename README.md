@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="Cinnamon Monitor Extension logo">
 </p>
 
-[Deutsch](README.de.md)
+<p align="center">
+  <a href="README.de.md">Deutsch</a>
+</p>
 
 Unofficial, not affiliated with Linux Mint.
 
